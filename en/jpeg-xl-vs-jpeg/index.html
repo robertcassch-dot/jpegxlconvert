@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>JPEG XL vs JPEG: We Measured Both on 16 Photos</title>
-<meta name="description" content="Our own test: JPEG XL re-packed 16 JPEGs 20.7% smaller and gave every one back bit for bit, and beat JPEG by 20–33% at equal quality.">
+<title>JPEG XL vs JPEG (JXL vs JPG): Measured on 16 Photos</title>
+<meta name="description" content="JXL vs JPG, tested on 16 photos: JPEG XL re-packed them 20.7% smaller and gave every one back bit for bit, and was 20–33% smaller at equal quality.">
 <link rel="canonical" href="https://jpegxlconvert.com/en/jpeg-xl-vs-jpeg/">
 <link rel="alternate" hreflang="en" href="https://jpegxlconvert.com/en/jpeg-xl-vs-jpeg/">
 <link rel="alternate" hreflang="es" href="https://jpegxlconvert.com/es/jpeg-xl-vs-jpeg/">
@@ -20,6 +20,8 @@
 <link rel="alternate" type="application/rss+xml" title="JXL Convert — Blog" href="/en/feed.xml">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Is JPEG XL better than JPEG?","acceptedAnswer":{"@type":"Answer","text":"For file size, yes: it came out smaller in every test we ran. It re-packed existing JPEGs 20.7% smaller without changing a single pixel, and when both were compressed to the same visual quality it needed 20 to 33% fewer bytes. JPEG still wins on speed and, above all, on compatibility: a JPEG opens everywhere, while a JPEG XL needs an app or browser that supports it."}},
+{"@type":"Question","name":"What's the difference between JPG and JXL?","acceptedAnswer":{"@type":"Answer","text":".jpg (or .jpeg) is the original JPEG format, in use since 1992. .jxl is JPEG XL, a newer format from the same JPEG committee, standardised as ISO/IEC 18181. It makes smaller files and adds things JPEG can't do: true lossless, transparency, animation and HDR. It can also hold a re-packed JPEG and give you the original .jpg back byte for byte."}},
 {"@type":"Question","name":"Does converting JPG to JPEG XL lose quality?","acceptedAnswer":{"@type":"Answer","text":"Not with the lossless re-pack, which is what cjxl does by default with a JPEG and what our JPG to JPEG XL converter does by default too: the pixels are untouched and the original JPEG can be rebuilt byte for byte. We checked all 16 of our test files with SHA-256. Quality is only lost if you deliberately re-encode the image with a lossy setting."}},
 {"@type":"Question","name":"How much smaller does JPEG XL make a JPEG?","acceptedAnswer":{"@type":"Answer","text":"In our test, 20.7% overall, between 11% and 29% per photo. Camera JPEGs saved more than phone JPEGs, and photos with an HDR gain map or a motion photo inside saved less, because those extras are stored unchanged."}},
 {"@type":"Question","name":"Can I convert the JPEG XL back to the original JPG?","acceptedAnswer":{"@type":"Answer","text":"Yes, as long as it was made by lossless re-packing: djxl photo.jxl photo.jpg gives you back the identical file, metadata included."}},
@@ -194,7 +196,9 @@
 <section class="block alt"><div class="wrap">
   <h2>Common questions</h2>
   <div class="faq">
-    <details open><summary>Does converting JPG to JPEG XL lose quality?</summary><div class="ans">Not with the lossless re-pack, which is what <code>cjxl</code> does by default with a JPEG and what our JPG to JPEG XL converter does by default too: the pixels are untouched and the original JPEG can be rebuilt byte for byte. We checked all 16 of our test files with SHA-256. Quality is only lost if you deliberately re-encode the image with a lossy setting.</div></details>
+    <details open><summary>Is JPEG XL better than JPEG?</summary><div class="ans">For file size, yes: it came out smaller in every test we ran. It re-packed existing JPEGs 20.7% smaller without changing a single pixel, and when both were compressed to the same visual quality it needed 20 to 33% fewer bytes. JPEG still wins on speed and, above all, on compatibility: a JPEG opens everywhere, while a JPEG&nbsp;XL needs an app or browser that supports it.</div></details>
+    <details><summary>What's the difference between JPG and JXL?</summary><div class="ans"><code>.jpg</code> (or <code>.jpeg</code>) is the original JPEG format, in use since 1992. <code>.jxl</code> is JPEG&nbsp;XL, a newer format from the same JPEG committee, standardised as ISO/IEC 18181. It makes smaller files and adds things JPEG can't do: true lossless, transparency, animation and HDR. It can also hold a re-packed JPEG and give you the original <code>.jpg</code> back byte for byte.</div></details>
+    <details><summary>Does converting JPG to JPEG XL lose quality?</summary><div class="ans">Not with the lossless re-pack, which is what <code>cjxl</code> does by default with a JPEG and what our JPG to JPEG XL converter does by default too: the pixels are untouched and the original JPEG can be rebuilt byte for byte. We checked all 16 of our test files with SHA-256. Quality is only lost if you deliberately re-encode the image with a lossy setting.</div></details>
     <details><summary>How much smaller does JPEG XL make a JPEG?</summary><div class="ans">In our test, 20.7% overall, between 11% and 29% per photo. Camera JPEGs saved more than phone JPEGs, and photos with an HDR gain map or a motion photo inside saved less, because those extras are stored unchanged.</div></details>
     <details><summary>Can I convert the JPEG XL back to the original JPG?</summary><div class="ans">Yes, as long as it was made by lossless re-packing: <code>djxl photo.jxl photo.jpg</code> gives you back the identical file, metadata included.</div></details>
     <details><summary>Is jpegli a reason to stay with JPEG?</summary><div class="ans">It narrows the gap, and the files open everywhere, which is a real advantage. But in our test JPEG XL still needed about 20% to 24% fewer bytes than jpegli for the same quality.</div></details>
